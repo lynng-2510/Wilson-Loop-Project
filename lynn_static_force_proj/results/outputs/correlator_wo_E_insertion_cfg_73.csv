@@ -1,0 +1,79 @@
+Reading gauge field: /home/m2427382/Wilson-Loop-Project/Em1/cnfg/Em1p4n73
+Reading temporal eigenvectors t=0: /home/m2427382/Wilson-Loop-Project/Em1/cnfg/n73/eigenvectors/Em1p4n73_evec_t0.h5
+Reading temporal eigenvectors t=1: /home/m2427382/Wilson-Loop-Project/Em1/cnfg/n73/eigenvectors/Em1p4n73_evec_t1.h5
+Reading temporal eigenvectors t=2: /home/m2427382/Wilson-Loop-Project/Em1/cnfg/n73/eigenvectors/Em1p4n73_evec_t2.h5
+Reading temporal eigenvectors t=3: /home/m2427382/Wilson-Loop-Project/Em1/cnfg/n73/eigenvectors/Em1p4n73_evec_t3.h5
+Reading temporal eigenvectors t=4: /home/m2427382/Wilson-Loop-Project/Em1/cnfg/n73/eigenvectors/Em1p4n73_evec_t4.h5
+Reading temporal eigenvectors t=5: /home/m2427382/Wilson-Loop-Project/Em1/cnfg/n73/eigenvectors/Em1p4n73_evec_t5.h5
+Reading temporal eigenvectors t=6: /home/m2427382/Wilson-Loop-Project/Em1/cnfg/n73/eigenvectors/Em1p4n73_evec_t6.h5
+Reading temporal eigenvectors t=7: /home/m2427382/Wilson-Loop-Project/Em1/cnfg/n73/eigenvectors/Em1p4n73_evec_t7.h5
+Reading temporal eigenvectors t=8: /home/m2427382/Wilson-Loop-Project/Em1/cnfg/n73/eigenvectors/Em1p4n73_evec_t8.h5
+
+RT source-average scan: cfg=73 Nv=10 R/a=0..4 T/a=1..8 T0Mode=fixed Nt0=1 rho_i=1
+META cfg=73 Nv=10 Rmin=0 Rmax=4 Tmin=1 Tmax=8 T0Mode=fixed Nt0=1 T0Fixed=0 T0Start=0 T0Stride=1 NeededTimes=9 temporal_bc=periodic rho=constant
+T0_LIST 0
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 1 1 13824 +1.0241463310130403e-07 +1.0869261746577542e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 1 2 13824 +7.4674801833714087e-08 +4.9875775692841937e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 1 3 13824 +5.8333218290396630e-08 +3.7216544982637403e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 1 4 13824 +4.5729187448440030e-08 +1.5761070664327527e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 2 1 13824 +6.3667143674283873e-08 -6.1327524304503513e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 2 2 13824 +3.7812578347156374e-08 -9.4814011149509253e-11
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 2 3 13824 +2.6386046215351784e-08 -9.2598108700104476e-11
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 2 4 13824 +1.8680770140020101e-08 -3.7593969494189137e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 3 1 13824 +3.8795780107040104e-08 -3.3872470083118923e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 3 2 13824 +1.7918462245544505e-08 -9.7849774596272303e-12
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 3 3 13824 +1.0922129479637818e-08 +1.7313031246051409e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 3 4 13824 +6.9212775781530429e-09 +1.8460904950119601e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 4 1 13824 +2.3500926685697949e-08 +1.9115362405042674e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 4 2 13824 +7.7604170719771494e-09 -2.3515060335192893e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 4 3 13824 +3.8922497512184466e-09 +4.6079255810891405e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 4 4 13824 +2.3139797894778873e-09 +6.3609867586439733e-11
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 5 1 13824 +1.4417328198735985e-08 +3.7252844033934664e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 5 2 13824 +3.9767439208248725e-09 -6.6598883717908942e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 5 3 13824 +1.6295374039470806e-09 -4.0968046590572677e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 5 4 13824 +6.8082986470152484e-10 -4.7170116913843936e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 6 1 13824 +9.3541749677252820e-09 +5.8046827057895241e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 6 2 13824 +1.5591231837157935e-09 +7.7601414135403467e-11
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 6 3 13824 +9.0680056706565646e-10 -2.1697252752535977e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 6 4 13824 +4.2942997196885571e-10 +2.2301930698101764e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 7 1 13824 +5.6741870297219387e-09 -9.1381955860891566e-11
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 7 2 13824 +9.0145450439576114e-10 -4.4246174944231104e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 7 3 13824 +3.8833437770432525e-10 -5.9086389606700544e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 7 4 13824 +4.3916819743911126e-10 -1.3190875877154228e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 8 1 13824 +2.7301144682118602e-09 -1.2664866608591312e-11
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 8 2 13824 -1.0233528055219314e-10 -2.9377339443471546e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 8 3 13824 +5.1506109440619991e-10 -2.5044796173282092e-10
+# DATA cfg T R Nsrc Re[avg L(R,T)] Im[avg L(R,T)]
+73 8 4 13824 +3.0626892272142087e-10 -1.3019726167082759e-10

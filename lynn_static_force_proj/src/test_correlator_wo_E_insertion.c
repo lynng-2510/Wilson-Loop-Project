@@ -11,8 +11,8 @@
 #include <DistEigvecsHdf5Reader.h>
 
 #define NV 10
-#define DEFAULT_RMAX 3
-#define DEFAULT_TMAX 4
+#define DEFAULT_RMAX 4
+#define DEFAULT_TMAX 8
 
 // Computing tau_x, tau_y, L
 static int site3_index(const int x, const int y, const int z, const int L[4]) {
@@ -606,8 +606,8 @@ int main(int argc, char **argv) {
         fflush(stdout);
     }
 
-    for (int T = 4; T <= tmax; T++) {
-        for (int R = 3; R <= rmax; R++) {
+    for (int T = 1; T <= tmax; T++) {
+        for (int R = 1; R <= rmax; R++) {
             qcd_complex_16 Lsum = {0.0, 0.0};
             long nsrc = 0;
 
@@ -715,13 +715,13 @@ int main(int argc, char **argv) {
 
             if (myid == 0) {
                 printf(
-                    "DATA %d %d %d %ld %+.16e %+.16e\n",
-                    nc,
-                    T,
-                    R,
-                    nsrc,
-                    Lavg.re,
-                    Lavg.im
+                    "# DATA cfg T R Nsrc "
+                    "Re[avg L(R,T)] Im[avg L(R,T)]\n"
+                );
+                printf(
+                    "%d %d %d %ld %+.16e %+.16e\n",
+                    nc, T, R, nsrc,
+                    Lavg.re, Lavg.im
                 );
                 fflush(stdout);
             }

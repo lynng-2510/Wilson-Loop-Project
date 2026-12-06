@@ -1,11 +1,12 @@
 #!/bin/bash
 #SBATCH --job-name=correlator_with_E_insertion
 #SBATCH --partition=compute2011
+#SBATCH --array=1-100
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=32G
-#SBATCH --output=/home/m2427382/Wilson-Loop-Project/lynn_static_force_proj/logs/job_%A_task_%a.out
+#SBATCH --output=/home/m2427382/Wilson-Loop-Project/lynn_static_force_proj/logs/with_E_job_%A_task_%a.out
 
 set -euo pipefail
 
@@ -22,7 +23,7 @@ export OPENBLAS_NUM_THREADS=1
 export MKL_THREADING_LAYER=sequential
 
 export NCFG="${NCFG:-${SLURM_ARRAY_TASK_ID:-1}}"
-export RMAX="${RMAX:-4}" 
+export RMAX="${RMAX:-4}"
 export TMAX="${TMAX:-8}"
 export T0_MODE="${T0_MODE:-fixed}"
 export T0_FIXED="${T0_FIXED:-0}"
@@ -38,7 +39,10 @@ echo "RMAX=${RMAX}"
 echo "TMAX=${TMAX}"
 echo "T0_MODE=${T0_MODE}"
 
-mkdir -p results
+mkdir -p results logs
+
+CFG_OUT="results/outputs/correlator_with_E_insertion_cfg_${NCFG}.csv"
+MERGED_OUT="results/spatial_avg_RT_R1-4_T1-8_n1-100.csv"
 
 mpirun \
   -x NCFG \
@@ -49,7 +53,15 @@ mpirun \
   -x T0_START \
   -x T0_STRIDE \
   -np 1 \
-  ./build/test_correlator_config_avr > results/correlator_cfg_${NCFG}.csv # append output to a text file
+  ./build/test_correlator_config_avr > "${CFG_OUT}"
 
-echo "cfg,T,R,Nsrc,Re,Im" > results/spatial_avg_RT_R1-4_T1-8_n1-100.csv
-cat results/correlator_cfg_*.csv >> results/spatial_avg_RT_R1-4_T1-8_n1-100.csv
+# Safely merge all completed configs 1..100 verbatim using an exclusive file lock
+(
+  flock -x 200
+  echo "cfg,T,R,Nsrc,Re,Im" > "${MERGED_OUT}"
+  for i in $(seq 1 100); do
+      if [ -f "results/outputs/correlator_with_E_insertion_cfg_${i}.csv" ]; then
+          cat "results/outputs/correlator_with_E_insertion_cfg_${i}.csv" >> "${MERGED_OUT}"
+      fi
+  done
+) 200>"results/.merge_with_E.lock"

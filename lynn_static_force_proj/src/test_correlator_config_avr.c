@@ -631,7 +631,7 @@ for (int source = 0; source < nt0; source++) {
             nc, L[0], L[1], L[2], L[3]
         );
 
-        printf("Nv=%d Rmin=0 Rmax=%d "
+        printf("Nv=%d Rmin=1 Rmax=%d "
             "Tmin=1 Tmax=%d T0Mode=%s Nt0=%d "
             "T0Fixed=%d T0Start=%d T0Stride=%d "
             "NeededTimes=%d temporal_bc=periodic "

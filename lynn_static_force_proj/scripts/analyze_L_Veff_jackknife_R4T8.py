@@ -128,7 +128,7 @@ def jackknife_error(samples):
 
     return np.sqrt(
         (n - 1) / n
-        * np.sum((samples - center) ** 2)
+- np.sum((samples - center) ** 2)
     )
 
 
